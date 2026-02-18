@@ -1,0 +1,16 @@
+{
+  "company": {
+    "name": "AutoStream",
+    "description": "AutoStream is a vehicle subscription platform.",
+    "support_email": "support@autostream.com"
+  },
+  "plans": {
+    "basic": "Access to standard vehicles.",
+    "premium": "Access to premium and electric vehicles.",
+    "enterprise": "Fleet solutions for businesses."
+  },
+  "faq": {
+    "refund_policy": "Refunds are processed within 5-7 business days.",
+    "cancellation": "You can cancel anytime from your dashboard."
+  }
+}
